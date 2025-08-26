@@ -1,5 +1,3 @@
-# DEPRECATED - This repository is no longer in use and will not be maintained.
-
 # Pages + U.S. Web Design System + Jekyll
 
 This [Jekyll theme](https://jekyllrb.com/docs/themes/) is developed using the [U.S. Web Design System v 2.0](https://v2.designsystem.digital.gov) and is focused on providing developers a starter kit and reference implementation for cloud.gov Pages websites.
